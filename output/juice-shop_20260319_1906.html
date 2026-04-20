@@ -1,0 +1,1977 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>API Report: juice-shop</title>
+    <style>body{font-family:'Segoe UI',sans-serif;background:#0f172a;color:#f1f5f9;padding:40px}
+    h1{color:#38bdf8}.stats{color:#94a3b8;margin-bottom:30px;border-bottom:1px solid #334155;padding-bottom:20px}</style>
+    </head><body><h1>API Extraction Report: juice-shop</h1>
+    <div class="stats">Generated: 2026-03-19 19:06:59 | Endpoints: <strong>119</strong></div>
+    
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/.well-known/security.txt</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve security.txt policy document</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/security.txt</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve security.txt policy document</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/ftp</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Directory listing of ftp folder</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/ftp/:file</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve public file from ftp folder (excluding quarantine)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/ftp/quarantine/:file</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve file from ftp quarantine folder</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/.well-known</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Directory listing of .well-known folder</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/encryptionkeys</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Directory listing of encryptionkeys folder</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/encryptionkeys/:file</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve encryption key file</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/support/logs</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Directory listing of logs folder</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/support/logs/:file</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve log file</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api-docs</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Swagger UI for API documentation</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/file-upload</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Upload and process zip/xml/yaml file</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/profile/image/file</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Upload profile image file</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/profile/image/url</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Upload profile image URL</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "imageUrl": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/memories</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Add memory with image</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "caption": "string",
+  "UserId": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "object"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Users</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List users (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "username": "string",
+  "email": "string",
+  "role": "string",
+  "profileImage": "string",
+  "deluxeToken": "string",
+  "lastLoginIp": "string",
+  "totpSecret": "string",
+  "isActive": "boolean"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Users/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get user by ID (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "username": "string",
+  "email": "string",
+  "role": "string",
+  "profileImage": "string",
+  "deluxeToken": "string",
+  "lastLoginIp": "string",
+  "totpSecret": "string",
+  "isActive": "boolean"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Products</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create product (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "name": "string",
+  "description": "string",
+  "price": "number",
+  "deluxePrice": "number",
+  "image": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "name": "string",
+  "description": "string",
+  "price": "number",
+  "deluxePrice": "number",
+  "image": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #f56565;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#f56565;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">DELETE</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Products/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Delete product by ID (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Challenges</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create challenge (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "name": "string",
+  "category": "string",
+  "description": "string",
+  "difficulty": "integer",
+  "mitigationUrl": "string",
+  "key": "string",
+  "tags": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Challenges/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get challenge by ID (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Hints</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create hint (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Hints/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get hint by ID (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Complaints</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List complaints (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "message": "string",
+  "file": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Complaints</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create complaint (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "message": "string",
+  "file": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Recycles</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List recycles</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "err": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Recycles</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create recycle (authenticated)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "AddressId": "integer",
+  "quantity": "integer",
+  "isPickup": "boolean",
+  "date": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Recycles/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get recycle item</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "AddressId": "integer",
+  "quantity": "integer",
+  "isPickup": "boolean",
+  "date": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Recycles/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update recycle (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #f56565;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#f56565;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">DELETE</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Recycles/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Delete recycle (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/SecurityQuestions</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create security question (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/SecurityQuestions/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get security question by ID (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/SecurityAnswers</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List security answers (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Feedbacks</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create feedback with captcha and challenges</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "comment": "string",
+  "rating": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "comment": "string",
+  "rating": "integer"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/BasketItems/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update basket item</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "quantity": "integer",
+  "BasketId": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "ProductId": "integer",
+  "BasketId": "integer",
+  "quantity": "integer"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/BasketItems</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Add basket item</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "key": "string",
+  "value": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "ProductId": "integer",
+    "BasketId": "integer",
+    "quantity": "integer"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #f56565;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#f56565;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">DELETE</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Quantitys/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Delete quantity (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Quantitys</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create quantity (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Users</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create user with challenges</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "email": "string",
+  "password": "string",
+  "passwordRepeat": "string",
+  "username": "string",
+  "role": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "username": "string",
+  "email": "string",
+  "role": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Cards</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Add payment card</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "UserId": "integer",
+  "fullName": "string",
+  "cardNum": "number",
+  "expMonth": "integer",
+  "expYear": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "UserId": "integer",
+  "fullName": "string",
+  "cardNum": "number",
+  "expMonth": "integer",
+  "expYear": "integer"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Cards</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List payment cards</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "fullName": "string",
+    "cardNum": "string",
+    "expMonth": "integer",
+    "expYear": "integer"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Cards/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update payment card (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #f56565;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#f56565;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">DELETE</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Cards/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Delete payment card</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Cards/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get payment card by ID</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "fullName": "string",
+    "cardNum": "string",
+    "expMonth": "integer",
+    "expYear": "integer"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/PrivacyRequests</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create privacy request</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/PrivacyRequests</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List privacy requests (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Addresss</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Add address</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Addresss</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List addresses</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "fullName": "string",
+    "mobileNum": "integer",
+    "zipCode": "string",
+    "streetAddress": "string",
+    "city": "string",
+    "state": "string",
+    "country": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Addresss/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update address</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #f56565;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#f56565;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">DELETE</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Addresss/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Delete address</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Addresss/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get address by ID</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "fullName": "string",
+    "mobileNum": "integer",
+    "zipCode": "string",
+    "streetAddress": "string",
+    "city": "string",
+    "state": "string",
+    "country": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Deliverys</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List delivery methods</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "name": "string",
+    "price": "number",
+    "eta": "number",
+    "icon": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Deliverys/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get delivery method by ID</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "name": "string",
+    "price": "number",
+    "eta": "number",
+    "icon": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/login</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">User login</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "email": "string",
+  "password": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "authentication": {
+    "token": "string",
+    "bid": "integer",
+    "umail": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/change-password</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Change password</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user": {
+    "id": "integer",
+    "email": "string",
+    "role": "string",
+    "password": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/reset-password</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Reset password</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "email": "string",
+  "answer": "string",
+  "new": "string",
+  "repeat": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user": {
+    "id": "integer",
+    "email": "string",
+    "role": "string",
+    "password": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/security-question</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get security question</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "question": {
+    "id": "integer",
+    "question": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/whoami</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get current user</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user": {
+    "id": "integer",
+    "email": "string",
+    "lastLoginIp": "string",
+    "profileImage": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/authentication-details</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get authentication details</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "id": "integer",
+    "email": "string",
+    "password": "string",
+    "totpSecret": "string",
+    "lastLoginTime": "integer"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/products/search</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Search products</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "name": "string",
+  "description": "string",
+  "price": "number",
+  "image": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/basket/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Retrieve basket</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "coupon": "string",
+  "Products": {
+    "id": "integer",
+    "name": "string",
+    "price": "number",
+    "deluxePrice": "number",
+    "description": "string",
+    "image": "string",
+    "BasketItem": {
+      "quantity": "integer"
+    }
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/basket/:id/checkout</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Place order from basket</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "orderDetails": {
+    "deliveryMethodId": "integer",
+    "paymentId": "string",
+    "addressId": "integer"
+  },
+  "UserId": "integer",
+  "couponData": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "orderConfirmation": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/basket/:id/coupon/:coupon</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Apply coupon to basket</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "discount": "number"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/admin/application-version</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get application version</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "version": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/admin/application-configuration</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get application configuration</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "config": "object"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/metrics</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve Prometheus metrics</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/2fa/status</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get 2FA status</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "setup": "boolean",
+  "secret": "string",
+  "email": "string",
+  "setupToken": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/2fa/verify</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Verify 2FA</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "tmpToken": "string",
+  "totpToken": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "authentication": {
+    "token": "string",
+    "bid": "integer",
+    "umail": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/2fa/setup</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Setup 2FA</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "password": "string",
+  "setupToken": "string",
+  "initialToken": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/2fa/disable</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Disable 2FA</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "password": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/order-history</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get order history</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "array"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/order-history/orders</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get all orders (accounting)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "array"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/order-history/:id/delivery-status</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Toggle delivery status (accounting)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "deliveryStatus": "boolean"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/wallet/balance</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get wallet balance</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "UserId": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "number"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/wallet/balance</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Add to wallet balance</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "UserId": "integer",
+  "paymentId": "integer",
+  "balance": "number"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": "number"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/deluxe-membership</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get deluxe membership status</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "membershipCost": "number"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/deluxe-membership</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Upgrade to deluxe</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "UserId": "integer",
+  "paymentMode": "string",
+  "paymentId": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": {
+    "confirmation": "string",
+    "token": "string"
+  }
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/b2b/v2/orders</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Place B2B order</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "cid": "string",
+  "orderLinesData": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "cid": "string",
+  "orderNo": "string",
+  "paymentDue": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/captcha</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get captcha</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "captchaId": "integer",
+  "captcha": "string",
+  "answer": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/image-captcha</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get image captcha</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "image": "string",
+  "answer": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/track-order/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Track order</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "data": [
+    {
+      "orderId": "string"
+    }
+  ]
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/country-mapping</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get country mapping</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/saveLoginIp</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Save login IP</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "integer",
+  "username": "string",
+  "email": "string",
+  "role": "string",
+  "lastLoginIp": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/user/data-export</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Export user data</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "UserId": "integer"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "userData": "string",
+  "confirmation": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/languages</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List languages</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "key": "string",
+  "lang": "string",
+  "icons": "array",
+  "shortKey": "string",
+  "percentage": "number",
+  "gauge": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/repeat-notification</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Repeat notification</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Continue code challenge</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "continueCode": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code-findIt</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Continue code find it phase</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "continueCode": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code-fixIt</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Continue code fix it phase</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "continueCode": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code-findIt/apply/:continueCode</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Restore progress find it</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "data": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code-fixIt/apply/:continueCode</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Restore progress fix it</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "data": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/continue-code/apply/:continueCode</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Restore progress</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "data": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/memories</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">List memories</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "data": [
+    {
+      "id": "integer",
+      "caption": "string",
+      "imagePath": "string",
+      "User": {
+        "id": "integer",
+        "username": "string",
+        "email": "string"
+      }
+    }
+  ]
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/chatbot/status</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Chatbot status</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "boolean",
+  "body": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/chatbot/respond</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Chatbot respond</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "query": "string",
+  "action": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "action": "string",
+  "body": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/products/:id/reviews</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Show product reviews</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>[{'product': 'integer', 'message': 'string', 'author': 'string', 'likesCount': 'integer', 'likedBy': 'array', 'liked': 'boolean'}]</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/products/:id/reviews</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Create product reviews</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "message": "string",
+  "author": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/products/reviews</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Like product reviews</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "id": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/web3/submitKey</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Submit web3 key</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "privateKey": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "success": "boolean",
+  "message": "string",
+  "status": "object"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/web3/nftUnlocked</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Check if NFT unlocked</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "boolean"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/web3/nftMintListen</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">NFT mint listener</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/web3/walletNFTVerify</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Verify wallet NFT</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/web3/walletExploitAddress</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Web3 wallet exploit listener</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/snippets/:challenge</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve vuln code snippet</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/snippets/verdict</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Check vuln lines</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/snippets/fixes/:key</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Serve code fixes</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/snippets/fixes</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Check correct fix</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/profile</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get user profile</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/profile</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update user profile</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/redirect</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Perform redirect</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/promotion</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Promotion video</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/video</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get video</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/the/devs/are/so/funny/they/hid/an/easter/egg/within/the/easter/egg</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Easter egg</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/this/page/is/hidden/behind/an/incredibly/high/paywall/that/could/only/be/unlocked/by/sending/1btc/to/us</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Premium content</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/we/may/also/instruct/you/to/refuse/all/reasonably/necessary/responsibility</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Privacy policy proof</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/dataerasure</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Data erasure endpoint</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/dataerasure</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Submit data erasure request</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/rest/update-product-reviews/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update product reviews</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #ed8936;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#ed8936;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">PUT</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/Feedbacks/:id</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Update feedback (denied)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+          </div>
+        </div></body></html>

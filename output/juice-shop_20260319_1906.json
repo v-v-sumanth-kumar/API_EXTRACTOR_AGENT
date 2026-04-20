@@ -1,0 +1,1273 @@
+{
+  "github_url": "https://github.com/juice-shop/juice-shop",
+  "extracted_at": "2026-03-19T19:06:59.386636",
+  "total_endpoints": 119,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/.well-known/security.txt",
+      "description": "Serve security.txt policy document",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/security.txt",
+      "description": "Serve security.txt policy document",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/ftp",
+      "description": "Directory listing of ftp folder",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/ftp/:file",
+      "description": "Serve public file from ftp folder (excluding quarantine)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/ftp/quarantine/:file",
+      "description": "Serve file from ftp quarantine folder",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/.well-known",
+      "description": "Directory listing of .well-known folder",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/encryptionkeys",
+      "description": "Directory listing of encryptionkeys folder",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/encryptionkeys/:file",
+      "description": "Serve encryption key file",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/support/logs",
+      "description": "Directory listing of logs folder",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/support/logs/:file",
+      "description": "Serve log file",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api-docs",
+      "description": "Swagger UI for API documentation",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/file-upload",
+      "description": "Upload and process zip/xml/yaml file",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/profile/image/file",
+      "description": "Upload profile image file",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/profile/image/url",
+      "description": "Upload profile image URL",
+      "request_schema": {
+        "imageUrl": "string"
+      },
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/rest/memories",
+      "description": "Add memory with image",
+      "request_schema": {
+        "caption": "string",
+        "UserId": "integer"
+      },
+      "response_schema": {
+        "status": "string",
+        "data": "object"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "description": "List users (authenticated)",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "username": "string",
+        "email": "string",
+        "role": "string",
+        "profileImage": "string",
+        "deluxeToken": "string",
+        "lastLoginIp": "string",
+        "totpSecret": "string",
+        "isActive": "boolean"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users/:id",
+      "description": "Get user by ID (authenticated)",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "username": "string",
+        "email": "string",
+        "role": "string",
+        "profileImage": "string",
+        "deluxeToken": "string",
+        "lastLoginIp": "string",
+        "totpSecret": "string",
+        "isActive": "boolean"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/Products",
+      "description": "Create product (authenticated)",
+      "request_schema": {
+        "name": "string",
+        "description": "string",
+        "price": "number",
+        "deluxePrice": "number",
+        "image": "string"
+      },
+      "response_schema": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "price": "number",
+        "deluxePrice": "number",
+        "image": "string"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Products/:id",
+      "description": "Delete product by ID (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "description": "Create challenge (denied)",
+      "request_schema": {
+        "name": "string",
+        "category": "string",
+        "description": "string",
+        "difficulty": "integer",
+        "mitigationUrl": "string",
+        "key": "string",
+        "tags": "string"
+      },
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/Challenges/:id",
+      "description": "Get challenge by ID (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Hints",
+      "description": "Create hint (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/Hints/:id",
+      "description": "Get hint by ID (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "description": "List complaints (authenticated)",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "message": "string",
+        "file": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "description": "Create complaint (authenticated)",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "message": "string",
+        "file": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "description": "List recycles",
+      "request_schema": {},
+      "response_schema": {
+        "err": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "description": "Create recycle (authenticated)",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "AddressId": "integer",
+        "quantity": "integer",
+        "isPickup": "boolean",
+        "date": "string (date)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "description": "Get recycle item",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "AddressId": "integer",
+        "quantity": "integer",
+        "isPickup": "boolean",
+        "date": "string (date)"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "description": "Update recycle (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "description": "Delete recycle (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "description": "Create security question (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityQuestions/:id",
+      "description": "Get security question by ID (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "description": "List security answers (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Feedbacks",
+      "description": "Create feedback with captcha and challenges",
+      "request_schema": {
+        "comment": "string",
+        "rating": "integer"
+      },
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "comment": "string",
+        "rating": "integer"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "description": "Update basket item",
+      "request_schema": {
+        "quantity": "integer",
+        "BasketId": "integer"
+      },
+      "response_schema": {
+        "id": "integer",
+        "ProductId": "integer",
+        "BasketId": "integer",
+        "quantity": "integer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "description": "Add basket item",
+      "request_schema": {
+        "key": "string",
+        "value": "integer"
+      },
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "ProductId": "integer",
+          "BasketId": "integer",
+          "quantity": "integer"
+        }
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "description": "Delete quantity (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "description": "Create quantity (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Users",
+      "description": "Create user with challenges",
+      "request_schema": {
+        "email": "string",
+        "password": "string",
+        "passwordRepeat": "string",
+        "username": "string",
+        "role": "string"
+      },
+      "response_schema": {
+        "id": "integer",
+        "username": "string",
+        "email": "string",
+        "role": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "description": "Add payment card",
+      "request_schema": {
+        "UserId": "integer",
+        "fullName": "string",
+        "cardNum": "number",
+        "expMonth": "integer",
+        "expYear": "integer"
+      },
+      "response_schema": {
+        "id": "integer",
+        "UserId": "integer",
+        "fullName": "string",
+        "cardNum": "number",
+        "expMonth": "integer",
+        "expYear": "integer"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "description": "List payment cards",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "fullName": "string",
+          "cardNum": "string",
+          "expMonth": "integer",
+          "expYear": "integer"
+        }
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "description": "Update payment card (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "description": "Delete payment card",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "description": "Get payment card by ID",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "fullName": "string",
+          "cardNum": "string",
+          "expMonth": "integer",
+          "expYear": "integer"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "description": "Create privacy request",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "description": "List privacy requests (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "description": "Add address",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "description": "List addresses",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "fullName": "string",
+          "mobileNum": "integer",
+          "zipCode": "string",
+          "streetAddress": "string",
+          "city": "string",
+          "state": "string",
+          "country": "string"
+        }
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "description": "Update address",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "description": "Delete address",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "description": "Get address by ID",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "fullName": "string",
+          "mobileNum": "integer",
+          "zipCode": "string",
+          "streetAddress": "string",
+          "city": "string",
+          "state": "string",
+          "country": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "description": "List delivery methods",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "name": "string",
+          "price": "number",
+          "eta": "number",
+          "icon": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "description": "Get delivery method by ID",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "name": "string",
+          "price": "number",
+          "eta": "number",
+          "icon": "string"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/login",
+      "description": "User login",
+      "request_schema": {
+        "email": "string",
+        "password": "string"
+      },
+      "response_schema": {
+        "authentication": {
+          "token": "string",
+          "bid": "integer",
+          "umail": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/change-password",
+      "description": "Change password",
+      "request_schema": {},
+      "response_schema": {
+        "user": {
+          "id": "integer",
+          "email": "string",
+          "role": "string",
+          "password": "string"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/reset-password",
+      "description": "Reset password",
+      "request_schema": {
+        "email": "string",
+        "answer": "string",
+        "new": "string",
+        "repeat": "string"
+      },
+      "response_schema": {
+        "user": {
+          "id": "integer",
+          "email": "string",
+          "role": "string",
+          "password": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "description": "Get security question",
+      "request_schema": {},
+      "response_schema": {
+        "question": {
+          "id": "integer",
+          "question": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/whoami",
+      "description": "Get current user",
+      "request_schema": {},
+      "response_schema": {
+        "user": {
+          "id": "integer",
+          "email": "string",
+          "lastLoginIp": "string",
+          "profileImage": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/authentication-details",
+      "description": "Get authentication details",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "id": "integer",
+          "email": "string",
+          "password": "string",
+          "totpSecret": "string",
+          "lastLoginTime": "integer"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/products/search",
+      "description": "Search products",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "price": "number",
+        "image": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/basket/:id",
+      "description": "Retrieve basket",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "coupon": "string",
+        "Products": {
+          "id": "integer",
+          "name": "string",
+          "price": "number",
+          "deluxePrice": "number",
+          "description": "string",
+          "image": "string",
+          "BasketItem": {
+            "quantity": "integer"
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/basket/:id/checkout",
+      "description": "Place order from basket",
+      "request_schema": {
+        "orderDetails": {
+          "deliveryMethodId": "integer",
+          "paymentId": "string",
+          "addressId": "integer"
+        },
+        "UserId": "integer",
+        "couponData": "string"
+      },
+      "response_schema": {
+        "orderConfirmation": "string"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/basket/:id/coupon/:coupon",
+      "description": "Apply coupon to basket",
+      "request_schema": {},
+      "response_schema": {
+        "discount": "number"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/admin/application-version",
+      "description": "Get application version",
+      "request_schema": {},
+      "response_schema": {
+        "version": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/admin/application-configuration",
+      "description": "Get application configuration",
+      "request_schema": {},
+      "response_schema": {
+        "config": "object"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "description": "Serve Prometheus metrics",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/rest/2fa/status",
+      "description": "Get 2FA status",
+      "request_schema": {},
+      "response_schema": {
+        "setup": "boolean",
+        "secret": "string",
+        "email": "string",
+        "setupToken": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/verify",
+      "description": "Verify 2FA",
+      "request_schema": {
+        "tmpToken": "string",
+        "totpToken": "string"
+      },
+      "response_schema": {
+        "authentication": {
+          "token": "string",
+          "bid": "integer",
+          "umail": "string"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/setup",
+      "description": "Setup 2FA",
+      "request_schema": {
+        "password": "string",
+        "setupToken": "string",
+        "initialToken": "string"
+      },
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/disable",
+      "description": "Disable 2FA",
+      "request_schema": {
+        "password": "string"
+      },
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/rest/order-history",
+      "description": "Get order history",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": "array"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/order-history/orders",
+      "description": "Get all orders (accounting)",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": "array"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/order-history/:id/delivery-status",
+      "description": "Toggle delivery status (accounting)",
+      "request_schema": {
+        "deliveryStatus": "boolean"
+      },
+      "response_schema": {
+        "status": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/wallet/balance",
+      "description": "Get wallet balance",
+      "request_schema": {
+        "UserId": "integer"
+      },
+      "response_schema": {
+        "status": "string",
+        "data": "number"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/wallet/balance",
+      "description": "Add to wallet balance",
+      "request_schema": {
+        "UserId": "integer",
+        "paymentId": "integer",
+        "balance": "number"
+      },
+      "response_schema": {
+        "status": "string",
+        "data": "number"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/deluxe-membership",
+      "description": "Get deluxe membership status",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "membershipCost": "number"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/deluxe-membership",
+      "description": "Upgrade to deluxe",
+      "request_schema": {
+        "UserId": "integer",
+        "paymentMode": "string",
+        "paymentId": "integer"
+      },
+      "response_schema": {
+        "status": "string",
+        "data": {
+          "confirmation": "string",
+          "token": "string"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/b2b/v2/orders",
+      "description": "Place B2B order",
+      "request_schema": {
+        "cid": "string",
+        "orderLinesData": "string"
+      },
+      "response_schema": {
+        "cid": "string",
+        "orderNo": "string",
+        "paymentDue": "string (date)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/captcha",
+      "description": "Get captcha",
+      "request_schema": {},
+      "response_schema": {
+        "captchaId": "integer",
+        "captcha": "string",
+        "answer": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/image-captcha",
+      "description": "Get image captcha",
+      "request_schema": {},
+      "response_schema": {
+        "image": "string",
+        "answer": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/track-order/:id",
+      "description": "Track order",
+      "request_schema": {},
+      "response_schema": {
+        "data": [
+          {
+            "orderId": "string"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/country-mapping",
+      "description": "Get country mapping",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/rest/saveLoginIp",
+      "description": "Save login IP",
+      "request_schema": {},
+      "response_schema": {
+        "id": "integer",
+        "username": "string",
+        "email": "string",
+        "role": "string",
+        "lastLoginIp": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/data-export",
+      "description": "Export user data",
+      "request_schema": {
+        "UserId": "integer"
+      },
+      "response_schema": {
+        "userData": "string",
+        "confirmation": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/languages",
+      "description": "List languages",
+      "request_schema": {},
+      "response_schema": {
+        "key": "string",
+        "lang": "string",
+        "icons": "array",
+        "shortKey": "string",
+        "percentage": "number",
+        "gauge": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/repeat-notification",
+      "description": "Repeat notification",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code",
+      "description": "Continue code challenge",
+      "request_schema": {},
+      "response_schema": {
+        "continueCode": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code-findIt",
+      "description": "Continue code find it phase",
+      "request_schema": {},
+      "response_schema": {
+        "continueCode": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code-fixIt",
+      "description": "Continue code fix it phase",
+      "request_schema": {},
+      "response_schema": {
+        "continueCode": "string"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code-findIt/apply/:continueCode",
+      "description": "Restore progress find it",
+      "request_schema": {},
+      "response_schema": {
+        "data": "string"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code-fixIt/apply/:continueCode",
+      "description": "Restore progress fix it",
+      "request_schema": {},
+      "response_schema": {
+        "data": "string"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code/apply/:continueCode",
+      "description": "Restore progress",
+      "request_schema": {},
+      "response_schema": {
+        "data": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/memories",
+      "description": "List memories",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "data": [
+          {
+            "id": "integer",
+            "caption": "string",
+            "imagePath": "string",
+            "User": {
+              "id": "integer",
+              "username": "string",
+              "email": "string"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/chatbot/status",
+      "description": "Chatbot status",
+      "request_schema": {},
+      "response_schema": {
+        "status": "boolean",
+        "body": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/chatbot/respond",
+      "description": "Chatbot respond",
+      "request_schema": {
+        "query": "string",
+        "action": "string"
+      },
+      "response_schema": {
+        "action": "string",
+        "body": "string"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/products/:id/reviews",
+      "description": "Show product reviews",
+      "request_schema": {},
+      "response_schema": [
+        {
+          "product": "integer",
+          "message": "string",
+          "author": "string",
+          "likesCount": "integer",
+          "likedBy": "array",
+          "liked": "boolean"
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/products/:id/reviews",
+      "description": "Create product reviews",
+      "request_schema": {
+        "message": "string",
+        "author": "string"
+      },
+      "response_schema": {
+        "status": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/rest/products/reviews",
+      "description": "Like product reviews",
+      "request_schema": {
+        "id": "string"
+      },
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/submitKey",
+      "description": "Submit web3 key",
+      "request_schema": {
+        "privateKey": "string"
+      },
+      "response_schema": {
+        "success": "boolean",
+        "message": "string",
+        "status": "object"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/web3/nftUnlocked",
+      "description": "Check if NFT unlocked",
+      "request_schema": {},
+      "response_schema": {
+        "status": "boolean"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/rest/web3/nftMintListen",
+      "description": "NFT mint listener",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/walletNFTVerify",
+      "description": "Verify wallet NFT",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/walletExploitAddress",
+      "description": "Web3 wallet exploit listener",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/snippets/:challenge",
+      "description": "Serve vuln code snippet",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/snippets/verdict",
+      "description": "Check vuln lines",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/snippets/fixes/:key",
+      "description": "Serve code fixes",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/snippets/fixes",
+      "description": "Check correct fix",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "description": "Get user profile",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/profile",
+      "description": "Update user profile",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/redirect",
+      "description": "Perform redirect",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/promotion",
+      "description": "Promotion video",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/video",
+      "description": "Get video",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/the/devs/are/so/funny/they/hid/an/easter/egg/within/the/easter/egg",
+      "description": "Easter egg",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/this/page/is/hidden/behind/an/incredibly/high/paywall/that/could/only/be/unlocked/by/sending/1btc/to/us",
+      "description": "Premium content",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/we/may/also/instruct/you/to/refuse/all/reasonably/necessary/responsibility",
+      "description": "Privacy policy proof",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/dataerasure",
+      "description": "Data erasure endpoint",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "POST",
+      "path": "/dataerasure",
+      "description": "Submit data erasure request",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "GET",
+      "path": "/rest/update-product-reviews/:id",
+      "description": "Update product reviews",
+      "request_schema": {},
+      "response_schema": {}
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "description": "Update feedback (denied)",
+      "request_schema": {},
+      "response_schema": {}
+    }
+  ]
+}

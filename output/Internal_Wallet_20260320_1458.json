@@ -1,0 +1,117 @@
+{
+  "github_url": "https://github.com/v-v-sumanth-kumar/Internal_Wallet",
+  "extracted_at": "2026-03-20T14:58:38.989064",
+  "total_endpoints": 6,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "description": "Health check endpoint",
+      "request_schema": {},
+      "response_schema": {
+        "status": "string",
+        "service": "string",
+        "version": "string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/wallets/topup",
+      "description": "Top-up user wallet (Purchase flow)",
+      "request_schema": {
+        "user_id": "string",
+        "asset_type_code": "string",
+        "amount": "number",
+        "payment_reference": "string",
+        "description": "string"
+      },
+      "response_schema": {
+        "transaction_id": "string",
+        "transaction_type": "string",
+        "status": "string",
+        "from_wallet_id": "integer",
+        "to_wallet_id": "integer",
+        "amount": "number",
+        "description": "string",
+        "created_at": "string (date)",
+        "completed_at": "string (date)"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/wallets/bonus",
+      "description": "Issue bonus/incentive credits to user",
+      "request_schema": {
+        "user_id": "string",
+        "asset_type_code": "string",
+        "amount": "number",
+        "reason": "string"
+      },
+      "response_schema": {
+        "transaction_id": "string",
+        "transaction_type": "string",
+        "status": "string",
+        "from_wallet_id": "integer",
+        "to_wallet_id": "integer",
+        "amount": "number",
+        "description": "string",
+        "created_at": "string (date)",
+        "completed_at": "string (date)"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/wallets/spend",
+      "description": "Spend credits from user wallet (Purchase flow)",
+      "request_schema": {
+        "user_id": "string",
+        "asset_type_code": "string",
+        "amount": "number",
+        "item_id": "string",
+        "description": "string"
+      },
+      "response_schema": {
+        "transaction_id": "string",
+        "transaction_type": "string",
+        "status": "string",
+        "from_wallet_id": "integer",
+        "to_wallet_id": "integer",
+        "amount": "number",
+        "description": "string",
+        "created_at": "string (date)",
+        "completed_at": "string (date)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/wallets/{user_id}/balance",
+      "description": "Get wallet balance for a user and asset type",
+      "request_schema": {},
+      "response_schema": {
+        "wallet_id": "integer",
+        "user_id": "string",
+        "asset_type_code": "string",
+        "balance": "number",
+        "is_system": "boolean",
+        "updated_at": "string (date)"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/wallets/{user_id}/transactions",
+      "description": "Get transaction history for a user",
+      "request_schema": {},
+      "response_schema": {
+        "transaction_id": "string",
+        "transaction_type": "string",
+        "status": "string",
+        "from_wallet_id": "integer",
+        "to_wallet_id": "integer",
+        "amount": "number",
+        "description": "string",
+        "created_at": "string (date)",
+        "completed_at": "string (date)"
+      }
+    }
+  ]
+}

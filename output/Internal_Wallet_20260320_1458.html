@@ -1,0 +1,152 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>API Report: Internal_Wallet</title>
+    <style>body{font-family:'Segoe UI',sans-serif;background:#0f172a;color:#f1f5f9;padding:40px}
+    h1{color:#38bdf8}.stats{color:#94a3b8;margin-bottom:30px;border-bottom:1px solid #334155;padding-bottom:20px}</style>
+    </head><body><h1>API Extraction Report: Internal_Wallet</h1>
+    <div class="stats">Generated: 2026-03-20 14:58:38 | Endpoints: <strong>6</strong></div>
+    
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/health</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Health check endpoint</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "status": "string",
+  "service": "string",
+  "version": "string"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/v1/wallets/topup</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Top-up user wallet (Purchase flow)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user_id": "string",
+  "asset_type_code": "string",
+  "amount": "number",
+  "payment_reference": "string",
+  "description": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "transaction_id": "string",
+  "transaction_type": "string",
+  "status": "string",
+  "from_wallet_id": "integer",
+  "to_wallet_id": "integer",
+  "amount": "number",
+  "description": "string",
+  "created_at": "string (date)",
+  "completed_at": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/v1/wallets/bonus</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Issue bonus/incentive credits to user</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user_id": "string",
+  "asset_type_code": "string",
+  "amount": "number",
+  "reason": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "transaction_id": "string",
+  "transaction_type": "string",
+  "status": "string",
+  "from_wallet_id": "integer",
+  "to_wallet_id": "integer",
+  "amount": "number",
+  "description": "string",
+  "created_at": "string (date)",
+  "completed_at": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #4299e1;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#4299e1;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">POST</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/v1/wallets/spend</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Spend credits from user wallet (Purchase flow)</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "user_id": "string",
+  "asset_type_code": "string",
+  "amount": "number",
+  "item_id": "string",
+  "description": "string"
+}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "transaction_id": "string",
+  "transaction_type": "string",
+  "status": "string",
+  "from_wallet_id": "integer",
+  "to_wallet_id": "integer",
+  "amount": "number",
+  "description": "string",
+  "created_at": "string (date)",
+  "completed_at": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/v1/wallets/{user_id}/balance</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get wallet balance for a user and asset type</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "wallet_id": "integer",
+  "user_id": "string",
+  "asset_type_code": "string",
+  "balance": "number",
+  "is_system": "boolean",
+  "updated_at": "string (date)"
+}</code></pre></div>
+          </div>
+        </div>
+        <div style="background:#1e293b;margin-bottom:15px;border-radius:8px;border-left:5px solid #48bb78;overflow:hidden">
+          <div style="padding:15px;display:flex;align-items:center;gap:15px;background:#334155">
+            <span style="background:#48bb78;color:#fff;padding:4px 10px;border-radius:4px;font-weight:bold;min-width:70px;text-align:center">GET</span>
+            <span style="font-family:monospace;font-size:1.1em;color:#e2e8f0">/api/v1/wallets/{user_id}/transactions</span>
+          </div>
+          <div style="padding:10px 15px;color:#94a3b8;font-size:.9em;font-style:italic">Get transaction history for a user</div>
+          <div style="padding:15px;display:flex;gap:15px;background:#0f172a;border-top:1px solid #334155">
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Request</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{}</code></pre></div>
+            <div style="flex:1"><strong style="color:#38bdf8;font-size:.75em;text-transform:uppercase">Response</strong>
+              <pre style="color:#cbd5e1;font-size:12px;white-space:pre-wrap;background:#1e293b;padding:10px;border-radius:4px;margin-top:5px"><code>{
+  "transaction_id": "string",
+  "transaction_type": "string",
+  "status": "string",
+  "from_wallet_id": "integer",
+  "to_wallet_id": "integer",
+  "amount": "number",
+  "description": "string",
+  "created_at": "string (date)",
+  "completed_at": "string (date)"
+}</code></pre></div>
+          </div>
+        </div></body></html>
